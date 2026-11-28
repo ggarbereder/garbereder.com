@@ -126,9 +126,10 @@
   }
 }
 
+// One turn on load, then still, like the glow pulse
 @media (prefers-reduced-motion: no-preference) {
   .portrait-hud::before {
-    animation: portrait-hud-spin 40s linear infinite;
+    animation: portrait-hud-spin 6s ease-out 0.6s;
   }
 }
 
