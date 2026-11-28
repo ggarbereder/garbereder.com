@@ -40,7 +40,7 @@ test.describe('portrait', () => {
     const portrait = page.locator('img#portrait');
     await expect(portrait).toHaveAttribute(
       'alt',
-      'Portrait of Gerrit Garbereder'
+      'Sci-fi style portrait of Gerrit Garbereder'
     );
     await expect(portrait).toHaveAttribute('loading', 'eager');
     await expect(portrait).toHaveAttribute('fetchpriority', 'high');
