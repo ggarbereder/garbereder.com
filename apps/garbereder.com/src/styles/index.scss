@@ -81,17 +81,13 @@
   }
 }
 
-/* ── Portrait HUD frame: tick ring with an orange arc, and scanlines ─ */
+/* ── Portrait HUD frame: tick ring with an orange arc ────────────── */
 .portrait-hud {
-  &::before,
-  &::after {
+  &::before {
     content: '';
     position: absolute;
     border-radius: 50%;
     pointer-events: none;
-  }
-
-  &::before {
     inset: -14px;
     background:
       conic-gradient(
@@ -107,15 +103,6 @@
       farthest-side,
       transparent calc(100% - 4px),
       #000 calc(100% - 3px)
-    );
-  }
-
-  &::after {
-    inset: 0;
-    background: repeating-linear-gradient(
-      to bottom,
-      transparent 0 2px,
-      rgb(2 13 18 / 0.14) 2px 3px
     );
   }
 }
