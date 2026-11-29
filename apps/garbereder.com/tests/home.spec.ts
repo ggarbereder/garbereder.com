@@ -34,41 +34,33 @@ test.describe('header', () => {
 });
 
 test.describe('portrait', () => {
-  test('has alt text, loads eagerly for LCP and is responsive', async ({
-    page,
-  }) => {
+  test('has alt text and loads eagerly for LCP', async ({ page }) => {
     const portrait = page.locator('img#portrait');
     await expect(portrait).toHaveAttribute(
       'alt',
-      'Portrait of Gerrit Garbereder'
+      'Illustrated portrait of Gerrit Garbereder'
     );
     await expect(portrait).toHaveAttribute('loading', 'eager');
     await expect(portrait).toHaveAttribute('fetchpriority', 'high');
-    await expect(portrait).toHaveAttribute('srcset', /256w.*845w/);
-    await expect(portrait).toHaveAttribute('sizes', /256px/);
     expect(
       await portrait.evaluate((img: HTMLImageElement) => img.naturalWidth)
     ).toBeGreaterThan(0);
   });
 
-  test('loads the AVIF version', async ({ page }) => {
+  test('loads the SVG illustration', async ({ page }) => {
     const current = await page
       .locator('img#portrait')
       .evaluate((img: HTMLImageElement) => img.currentSrc);
-    expect(current).toMatch(/\.avif$/);
+    expect(current).toMatch(/\.svg$/);
   });
 
-  test('is preloaded from the head with the same AVIF srcset', async ({
-    page,
-  }) => {
-    const srcset = await page
-      .locator('picture source[type="image/avif"]')
-      .getAttribute('srcset');
+  test('is preloaded from the head with the same SVG', async ({ page }) => {
+    const src = await page.locator('img#portrait').getAttribute('src');
     const preload = page.locator(
-      'link[rel="preload"][as="image"][type="image/avif"]'
+      'link[rel="preload"][as="image"][type="image/svg+xml"]'
     );
     await expect(preload).toHaveCount(1);
-    await expect(preload).toHaveAttribute('imagesrcset', srcset ?? '');
+    await expect(preload).toHaveAttribute('href', src ?? '');
   });
 });
 
