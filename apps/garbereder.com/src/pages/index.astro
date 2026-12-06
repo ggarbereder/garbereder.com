@@ -3,10 +3,10 @@ import Main from '../layouts/main.astro';
 import Header from '../components/header.astro';
 import Content from '../components/content.astro';
 import Footer from '../components/footer.astro';
-import { avifSrcset, sizes } from '../components/portrait-sources';
+import { portraitSrc } from '../components/portrait-sources';
 ---
 
-<Main lcpPreload={{ srcset: avifSrcset, sizes, type: 'image/avif' }}>
+<Main lcpPreload={{ href: portraitSrc, type: 'image/svg+xml' }}>
   <Header href="cv" />
   <main id="main-content">
     <Content id="cv" />

@@ -11,8 +11,8 @@ interface Props {
   keywords?: string;
   /** Keep the page out of search results (no canonical, robots noindex). */
   noindex?: boolean;
-  /** Optional LCP image preload, so the image is discoverable from HTML immediately. Must match the image's srcset and sizes. */
-  lcpPreload?: { srcset: string; sizes: string; type: string };
+  /** Optional LCP image preload, so the image is discoverable from HTML immediately. Must match the image's src. */
+  lcpPreload?: { href: string; type: string };
 }
 
 const {
@@ -40,8 +40,7 @@ const {
       rel="preload"
       as="image"
       type={lcpPreload.type}
-      imagesrcset={lcpPreload.srcset}
-      imagesizes={lcpPreload.sizes}
+      href={lcpPreload.href}
     />
   )}
   <title>{title}</title>
