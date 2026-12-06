@@ -16,22 +16,22 @@
   },
   "devDependencies": {
     "@astrojs/preact": "^6.1.6",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@axe-core/playwright": "^4.14.1",
     "@fontsource-variable/quicksand": "^5.3.0",
     "@garbereder/config": "*",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "cssnano": "^10.0.0",
-    "html-validate": "^11.22.1",
+    "html-validate": "^11.25.0",
     "postcss": "^8.5.33",
     "preact": "^11.2.0",
     "sass": "^1.108.2",
     "tailwindcss": "^4.3.3",
     "vite": "^8.3.4",
     "vite-imagetools": "^12.0.2",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.170.0"
   }
 }
