@@ -54,12 +54,12 @@
   },
   "devDependencies": {
     "@garbereder/config": "*",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "eslint": "^10.15.0",
+    "eslint": "^10.17.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.2",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "allowScripts": {
