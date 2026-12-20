@@ -15,23 +15,23 @@
     "test:visual:update": "playwright test --grep @visual --update-snapshots"
   },
   "devDependencies": {
-    "@astrojs/preact": "^6.1.6",
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/preact": "^6.1.7",
+    "@astrojs/sitemap": "^3.7.8",
     "@axe-core/playwright": "^4.14.1",
     "@fontsource-variable/quicksand": "^5.3.1",
     "@garbereder/config": "*",
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.14",
-    "cssnano": "^10.1.0",
-    "html-validate": "^11.28.0",
-    "postcss": "^8.5.33",
+    "astro": "^7.5.2",
+    "cssnano": "^10.1.1",
+    "html-validate": "^11.29.0",
+    "postcss": "^8.5.35",
     "preact": "^11.3.0",
     "sass": "^1.109.0",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vite-imagetools": "^12.0.2",
-    "wrangler": "^4.172.1"
+    "wrangler": "^4.175.0"
   }
 }
