@@ -27,7 +27,7 @@
     "cssnano": "^10.1.0",
     "html-validate": "^11.28.0",
     "postcss": "^8.5.33",
-    "sass": "^1.109.0",
+    "sass": "^2.1.0",
     "tailwindcss": "^4.3.3",
     "wrangler": "^4.172.1"
   }
